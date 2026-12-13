@@ -1,4 +1,4 @@
-const API_BASE_URL = "http://localhost:8081";
+const API_BASE_URL = "";
 
 export async function apiRequest(path, options = {}) {
   const headers = new Headers(options.headers || {});
@@ -25,7 +25,7 @@ export async function apiRequest(path, options = {}) {
 }
 
 export function imageUrl(fileName) {
-  return `${API_BASE_URL}/images/${encodeURIComponent(fileName)}`;
+  return `/images/${encodeURIComponent(fileName)}`;
 }
 
 export const login = (body) =>
